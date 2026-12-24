@@ -68,12 +68,9 @@ h1 span{display:block;color:var(--navy-mid)}
 .tagline{margin-top:28px;padding-left:22px;border-left:2px solid var(--flame);font-size:clamp(21px,2.2vw,29px);line-height:1.35;font-weight:500;letter-spacing:-.01em;max-width:27em}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 figure{position:relative;margin-right:12px}
-figure svg{display:block;width:100%;border:1px solid var(--rule);border-radius:2px;position:relative;box-shadow:0 34px 60px -34px rgb(7 21 39/.5)}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:2px;position:relative;box-shadow:0 34px 60px -34px rgb(7 21 39/.5)}
 figure::before{content:"";position:absolute;inset:12px -12px 20px 12px;border:1px solid var(--flame-line);border-radius:2px}
 figcaption{margin-top:24px;color:var(--ink-3)}
-figure text{font:600 9.5px Geist,sans-serif;fill:#fff}
-.record{transform-origin:160px 200px;animation:spin 24s linear infinite}
-@keyframes spin{to{transform:rotate(1turn)}}
 
 .metrics{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(40px,5vw,72px);border-top:1px solid var(--navy);border-bottom:1px solid var(--rule)}
 .metrics div{display:flex;flex-direction:column;gap:10px;padding:24px 20px 24px 0}
@@ -144,5 +141,5 @@ footer h2+p{color:#c5d1e2;font-size:19px;max-width:46ch}
   .spine{padding-left:28px}
   .spine article::before{left:-28px}
 }
-@media(prefers-reduced-motion:reduce){.record{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 @media print{.masthead,.skip,figure{display:none}article,.creds div{break-inside:avoid}}
